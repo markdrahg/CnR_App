@@ -1,5 +1,6 @@
 {
   "expo": {
+    "scheme": "CnRapp",
     "name": "CnR_App",
     "slug": "CnR_App",
     "version": "1.0.0",
