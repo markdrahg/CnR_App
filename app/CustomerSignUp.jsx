@@ -36,7 +36,7 @@ export default function CustomerSignupScreen() {
           
           {/* Logo Element */}
           <Image
-            source={require('../assets/img/CnR-2.png')}
+            source={require('../assets/img/CnR-3.png')}
             style={styles.logo}
             resizeMode="contain"
           />

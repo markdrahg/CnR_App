@@ -10,7 +10,7 @@
         
 //         {/* Logo Element */}
 //         <Image
-//           source={require('../assets/img/CnR-1.png')}
+//           source={require('../assets/img/CnR-3.png')}
 //           style={styles.logo}
 //           resizeMode="contain"
 //         />
@@ -89,7 +89,7 @@ export default function UserSelect() {
         
         {/* Logo Element */}
         <Image
-          source={require('../assets/img/CnR-1.png')}
+          source={require('../assets/img/CnR-3.png')}
           style={styles.logo}
           resizeMode="contain"
         />

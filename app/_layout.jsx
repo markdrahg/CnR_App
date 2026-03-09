@@ -15,10 +15,10 @@ export default function RootLayout() {
       }}>
         <Stack.Screen name="index" options={{ title: 'Start', headerShown: false }} />
         <Stack.Screen name="(vendor_tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="VendorSignUp" options={{ title: 'Sign Up', headerShown: true }} />
-        <Stack.Screen name="VendorLogin" options={{ title: 'Login', headerShown: true }} />
-        <Stack.Screen name="CustomerSignUp" options={{ title: 'Sign Up', headerShown: true }} />
-        <Stack.Screen name="CustomerLogin" options={{ title: 'Login', headerShown: true }} />
+        <Stack.Screen name="VendorSignUp" options={{ title: 'Sign Up', headerShown: false }} />
+        <Stack.Screen name="VendorLogin" options={{ title: 'Login', headerShown: false }} />
+        <Stack.Screen name="CustomerSignUp" options={{ title: 'Sign Up', headerShown: false }} />
+        <Stack.Screen name="CustomerLogin" options={{ title: 'Login', headerShown: false }} />
       </Stack>
     </>
   )
